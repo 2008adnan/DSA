@@ -18,7 +18,7 @@ I'm using this repository to track my consistency, strengthen my problem-solving
 - Improve logical thinking and problem-solving.
 - Solve problems from platforms like LeetCode, Codeforces and takeUforward.
 - Maintain a record of my progress and solutions.
-- Prepare for competitive programming and technical interviews.
+- Prepare for competitive programming.
 
 ## 📈 My Progress
 
